@@ -19,7 +19,7 @@ with open("./Input/Letters/starting_letter.txt","r") as sample_letter:
     for name in invitees_list:
         stripped_name = name.strip()
         new_letter = letter_content.replace(placeholder,name)
-        #print(stripped_name)
+        print(stripped_name)
         #print(letter_content)
         print(new_letter)
         with open(f"./Output/ReadyToSend/letter_for_{stripped_name}.txt",mode="w") as new_letter_file:
